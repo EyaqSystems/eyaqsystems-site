@@ -183,3 +183,8 @@
   .fefo-list button { grid-template-columns: 1.6rem 1fr auto; }
   .fefo-list span { display: none; }
 }
+
+@media (max-width: 640px) {
+  .scene .desk[data-tilt], .scene .pos[data-tilt], .scene .fefo[data-tilt] { transform: none; }
+  .scene .desk .pane, .scene .pos-ticket { transform: none; }
+}
